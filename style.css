@@ -1,0 +1,138 @@
+:root {
+  --red: #d62828;
+  --blue: #1d4ed8;
+  --bg: #f9fafb;
+  --text: #1f2937;
+  --light: #ffffff;
+  --border: #e5e7eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.header {
+  position: sticky; 
+  top: 0;
+  background: var(--light);
+  border-bottom: 1px solid var(--border);
+  z-index: 100;
+}
+
+.nav-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+}
+
+.logo img {
+  height: 40px;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 500;
+}
+
+.btn-nav {
+  color: var(--red);
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: var(--light);
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+}
+
+.hero-actions {
+  margin-top: 30px;
+}
+
+.btn-primary {
+  background: var(--red);
+  color: white;
+  padding: 12px 22px;
+  border-radius: 6px;
+  text-decoration: none;
+  display: inline-block;
+  margin: 5px;
+}
+
+.btn-secondary {
+  border: 1px solid var(--red);
+  color: var(--red);
+  padding: 12px 22px;
+  border-radius: 6px;
+  text-decoration: none;
+  margin: 5px;
+}
+
+.section {
+  max-width: 900px;
+  margin: auto;
+  padding: 70px 20px;
+}
+
+.section.light {
+  background: var(--light);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: var(--light);
+  border: 1px solid var(--border);
+  padding: 20px;
+  border-radius: 10px;
+  font-style: italic;
+}
+
+.quiz-box button {
+  display: block;
+  margin: 10px 0;
+  padding: 10px;
+  width: 100%;
+}
+
+.inquiry-form input,
+.inquiry-form select,
+.inquiry-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+}
+
+.footer {
+  text-align: center;
+  padding: 30px;
+  color: #6b7280;
+}
